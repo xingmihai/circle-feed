@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T03:25:00.526Z",
+  "updatedAt": "2026-12-10T23:13:52.995Z",
   "sourceCount": 2,
   "sources": [
     {
@@ -18,6 +18,15 @@
     }
   ],
   "items": [
+    {
+      "title": "开源一个由 AI 整理的资源导航站",
+      "link": "https://www.vvhan.com/article/knowledge-web-open-source",
+      "published": "Thu, 10 Dec 2026 15:30:00 GMT",
+      "timestamp": 1796916600000,
+      "sourceName": "韩小韩博客",
+      "sourceAvatar": "https://q1.qlogo.cn/g?b=qq&nk=1655466387&s=100",
+      "sourceSite": "https://www.vvhan.com"
+    },
     {
       "title": "小飞机网盘直链解析 — Cloudflare Worker 一键跳过分享页直接下载",
       "link": "https://blog.xiaow.qzz.io/article/fjp-direct-download/",
@@ -95,15 +104,6 @@
       "link": "https://www.vvhan.com/article/new-pay-qrcode",
       "published": "Tue, 06 May 2025 16:16:16 GMT",
       "timestamp": 1746548176000,
-      "sourceName": "韩小韩博客",
-      "sourceAvatar": "https://q1.qlogo.cn/g?b=qq&nk=1655466387&s=100",
-      "sourceSite": "https://www.vvhan.com"
-    },
-    {
-      "title": "从Hexo到Astro博客1分钟迁移指南",
-      "link": "https://www.vvhan.com/article/hexo-to-astro-1-minute-migration-guide",
-      "published": "Mon, 07 Apr 2025 17:20:46 GMT",
-      "timestamp": 1744046446000,
       "sourceName": "韩小韩博客",
       "sourceAvatar": "https://q1.qlogo.cn/g?b=qq&nk=1655466387&s=100",
       "sourceSite": "https://www.vvhan.com"
