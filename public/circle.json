@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T20:01:27.953Z",
-  "sourceCount": 2,
+  "updatedAt": "2027-01-01T07:22:16.078Z",
+  "sourceCount": 3,
   "sources": [
     {
       "name": "笑的博客",
@@ -15,9 +15,24 @@
       "avatar": "https://q1.qlogo.cn/g?b=qq&nk=1655466387&s=100",
       "feedUrl": "https://www.vvhan.com/rss.xml",
       "ok": true
+    },
+    {
+      "name": "云速导航",
+      "site": "https://www.7j.pw/",
+      "avatar": "https://7j.pw/apple-touch-icon.png",
+      "ok": false
     }
   ],
   "items": [
+    {
+      "title": "复扫雷 Complexweeper：当扫雷里的雷变成复数",
+      "link": "https://blog.xiaow.qzz.io/article/complex-sweeper-html/",
+      "published": "Fri, 01 Jan 2027 08:12:54 GMT",
+      "timestamp": 1798791174000,
+      "sourceName": "笑的博客",
+      "sourceAvatar": "https://q1.qlogo.cn/g?b=qq&nk=548541786&s=100",
+      "sourceSite": "https://blog.xiaow.qzz.io"
+    },
     {
       "title": "开源一个由 AI 整理的资源导航站",
       "link": "https://www.vvhan.com/article/knowledge-web-open-source",
@@ -73,15 +88,6 @@
       "sourceSite": "https://www.vvhan.com"
     },
     {
-      "title": "在termux安装blutter教程",
-      "link": "https://blog.xiaow.qzz.io/article/termux-install-blutter/",
-      "published": "Sat, 21 Mar 2026 15:50:12 GMT",
-      "timestamp": 1774108212000,
-      "sourceName": "笑的博客",
-      "sourceAvatar": "https://q1.qlogo.cn/g?b=qq&nk=548541786&s=100",
-      "sourceSite": "https://blog.xiaow.qzz.io"
-    },
-    {
       "title": "你还在用真实邮箱注册网站？等等，你真的想清楚了吗？",
       "link": "https://www.vvhan.com/article/tempmail100-email",
       "published": "Tue, 24 Jun 2025 13:16:16 GMT",
@@ -109,5 +115,10 @@
       "sourceSite": "https://www.vvhan.com"
     }
   ],
-  "failures": []
+  "failures": [
+    {
+      "name": "云速导航",
+      "error": "未探测到订阅源（可手动填写 feed 地址）"
+    }
+  ]
 }
